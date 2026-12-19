@@ -10,7 +10,7 @@ Ordeno, controlo y automatizo la tesorería para que la gerencia vea sus saldos 
 
 ## Portafolio de proyectos
 
-https://andreapazn-blip.github.io
+https://andreapazn.github.io
 
 Tres proyectos de tesorería corporativa, con ejemplos de cifras ficticias: sistema de control con tablero en Power BI, proyección de flujo de caja a 13 semanas, y manual de procedimientos con controles de conciliación.
 
